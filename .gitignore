@@ -1,0 +1,7 @@
+# Python-Umgebung und Caches
+.venv/
+__pycache__/
+*.pyc
+
+# Gesammelte Daten (Archiv, Exporte, Alarm-Log) – werden lokal erzeugt
+daten/
